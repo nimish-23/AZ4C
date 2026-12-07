@@ -22,6 +22,8 @@ The project also includes a separate terminal-based chatbot interface that makes
 
 The project follows a hybrid LLM + rule-based architecture.
 
+![Basket Lane System Architecture](architecture.png)
+
 ### Core support agent
 
 1. **Intent extraction:** The LLM interprets the customer's message and extracts structured intent.
